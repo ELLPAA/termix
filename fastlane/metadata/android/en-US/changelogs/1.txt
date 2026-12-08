@@ -1,0 +1,5 @@
+Initial FOSS release of TermiX:
+• Termux SSH + 2D VT/TrueColor PTY + SFTP frontend (Ed25519 Keystore + TOFU host pinning)
+• Soft-wrap-aware terminal copy & full-size OSC 52 / tmux passthrough clipboard support
+• OSC 133 command blocks, dual-mode composer & >15s background completion alerts
+• Share-to-Project SFTP dropzone & API-free AI Coding Bridge with diff preview and 1-tap undo

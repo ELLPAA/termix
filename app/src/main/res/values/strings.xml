@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">TermiX</string>
+    <string name="tab_new">New Tab</string>
+    <string name="tab_close">Close Tab</string>
+    <string name="split_pane">Split Pane</string>
+    <string name="unsplit_pane">Close Split</string>
+    <string name="theme_studio">Theme Studio</string>
+    <string name="termux_import">Import Termux</string>
+    <string name="clipboard_history">Clipboard</string>
+    <string name="file_browser">Home Files</string>
+    <string name="snippets_title">Workflows</string>
+    <string name="selection_mode_on">Select Mode On</string>
+    <string name="selection_mode_off">Select Text</string>
+    <string name="safe_paste_title">Multi-Line Paste Guard</string>
+    <string name="safe_paste_warning">Clipboard contains multiple lines that may execute immediately.</string>
+    <string name="action_paste_run">Paste as-is</string>
+    <string name="action_paste_single_line">Flatten to 1 line</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_run">Run</string>
+    <string name="action_insert">Insert</string>
+    <string name="command_hint">Enter command or tap a workflow…</string>
+</resources>

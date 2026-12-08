@@ -1,0 +1,9 @@
+TermiX is a 100% Free and Open Source (FOSS) Android SSH, 2D terminal, and SFTP frontend built to work cleanly alongside your existing Termux installation (127.0.0.1:8022) or any remote SSH server.
+
+Highlights:
+• Real 2D VT/xterm-256color/TrueColor Terminal: Full-screen interactive support for vim, nvim, htop, git, and tmux with soft-wrap-aware copy selection and OSC 52 clipboard integration (including tmux DCS passthrough).
+• Hardware-Backed Ed25519 Auth & TOFU Pinning: Generates an ssh-ed25519 keypair protected at rest by Android Keystore AES-GCM, plus Trust-On-First-Use host fingerprint verification.
+• Stateful OSC 133 Command Blocks: Consent-based shell integration captures command exit codes, durations, live working directory, and tappable error locations, plus background completion alerts for long-running commands (>15s).
+• Share-to-Project SFTP Dropzone: Receive shared files from any Android app and upload them atomically into your active Termux project over SFTP.
+• API-Free AI Coding Bridge (@@termix-bridge v1): Pack selected project files and scrubbed error logs (protected by a 3-layer secret redactor) to share with external AI apps, then diff-preview, atomically patch over SFTP, and undo with one tap.
+• Privacy First: Zero telemetry, zero analytics, zero proprietary SDKs, and zero API keys required.
